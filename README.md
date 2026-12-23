@@ -8,3 +8,4 @@ Run `sh words.sh` to print how many words `greetings.txt` holds.
 This line came straight to main.
 So did this one.
 A person wrote this line.
+Main moved on.
