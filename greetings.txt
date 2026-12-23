@@ -2,4 +2,3 @@ Hello
 Good morning
 Good evening
 Good night
-Hello
