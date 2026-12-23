@@ -1,1 +1,0 @@
-sh check.sh
