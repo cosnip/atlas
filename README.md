@@ -6,3 +6,4 @@ Pushes were tried here.
 Run `sh words.sh` to print how many words `greetings.txt` holds.
 `greetings.txt` holds five greetings.
 This line came straight to main.
+So did this one.
