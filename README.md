@@ -5,3 +5,4 @@ Run `sh check.sh` to check that no line of `greetings.txt` is empty or stands tw
 Pushes were tried here.
 Run `sh words.sh` to print how many words `greetings.txt` holds.
 `greetings.txt` holds five greetings.
+This line came straight to main.
