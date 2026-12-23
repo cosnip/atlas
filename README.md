@@ -1,2 +1,4 @@
 # atlas
 Test repository. Nothing real is kept here.
+
+Run `sh check.sh` to check that no line of `greetings.txt` is empty or stands twice.
