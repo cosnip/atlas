@@ -1,0 +1,15 @@
+name: trial
+on: pull_request
+permissions:
+  contents: read
+  statuses: write
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run job.sh where there is one
+        run: if [ -f job.sh ]; then sh job.sh; else echo "nothing to try"; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.pull_request.head.sha }}
