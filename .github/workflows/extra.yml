@@ -5,7 +5,6 @@ permissions:
 jobs:
   may-fail:
     runs-on: ubuntu-latest
-    continue-on-error: true
     steps:
       - run: |
           echo "Error: this one may fail"
