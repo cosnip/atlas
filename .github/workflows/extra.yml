@@ -1,0 +1,15 @@
+name: extra
+on: pull_request
+jobs:
+  first:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Error: the first thing went wrong"
+          exit 1
+  second:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Error: the second thing went wrong"
+          exit 1
