@@ -1,8 +1,0 @@
-name: extra
-on: pull_request
-jobs:
-  may-fail:
-    runs-on: ubuntu-latest
-    continue-on-error: true
-    steps:
-      - run: exit 1
