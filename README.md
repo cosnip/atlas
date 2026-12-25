@@ -22,3 +22,4 @@ The repairs of 25 December were tried here.
 A refused push was told at once.
 A merged request was seen beside an open one.
 Both requests of one card were merged.
+The first minutes of a pull request were read.
